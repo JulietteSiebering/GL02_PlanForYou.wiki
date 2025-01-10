@@ -19,7 +19,7 @@ Il reste les 6 problèmes suivant que nous n'avons pas résolus.
 > Bien différencier les commentaires de la réponse numérique
 3. Support du type Composition (Essay in english)
 
-### Les autres problèmes :
+### Le respect des exigences du cahier des charges :
 4. Comparer le contenu d'une question à celui d'une autre.
 > Lors de la création d'un examen, il n'est pas possible d'ajouter deux fois la même question provennant d'un même fichier.
 > Or si une question se trouve dans une base de donnée 1 mais aussi dans une base de donnée 2, elle pourrait alors être ajoutée deux fois dans un examen.
