@@ -1,4 +1,8 @@
-Vous trouverez nos recettes des tests :
+## Présentation et documents
+Le code est organisé de la manière suivante : 
+
+
+Vous trouverez nos recettes des tests : [Le lien (the link)](https://docs.google.com/document/d/1KuMT7xgSa_IuHUFQrtlHdGOxaQBWFGhOCAJsm2WKbQA/edit?usp=sharing)
 
 ## Pistes d'améliorations
 Nous avons identifié 3 améliorations possibles.
