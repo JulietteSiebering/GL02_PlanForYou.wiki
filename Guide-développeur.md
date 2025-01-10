@@ -1,8 +1,17 @@
 ## Présentation et documents
-Le code est organisé de la manière suivante : 
+### Le code est organisé de la manière suivante : 
+- Le dossier test contient des examens avec différents types de questions.
+- Le dossier SujetB_data est la base de données de questions. Chaque fichier contient différentes questions autour d'un même sujet.
+- Le fichier caporalCli.js est le fichier qui redirige vers le fichier correspondant à la commande entrée dans le terminal.
+> Les correspondances aux exigences sont indiquées dans ce fichier.
+- Le fichier secondaryFonctions.js contient des fonctions utilisées pour différentes exigences.
+- Le fichier user.json contient les différents profils avec lesquels il est possible de se connecter.
+- Les autres fichiers qui ne sont pas dans un dossier sont les fichiers codant une/plusieurs exigence.s.
+> Exception au README.txt, au .gitignore, au package-lock.json et au package.json.
 
 
-Vous trouverez nos recettes des tests : [Le lien (the link)](https://docs.google.com/document/d/1KuMT7xgSa_IuHUFQrtlHdGOxaQBWFGhOCAJsm2WKbQA/edit?usp=sharing)
+### Vous trouverez nos recettes des tests : 
+[Le lien (the link)](https://docs.google.com/document/d/1gqFQLZdHmOC9jr9MOVmhRn2WnX-5v46223WYPvimu-4/edit?usp=drive_link)
 
 ## Pistes d'améliorations
 Nous avons identifié 3 améliorations possibles.
